@@ -1,6 +1,6 @@
 # User Management App (Node.js & React + Vite)
 
-This is a simple, full-stack test application that allows for the creation and retrieval of users. The project consists of a Node.js backend API and a React frontend application.
+This is a simple application that allows for the creation and retrieval of users. The project consists of a Node.js backend API and a React frontend application.
 
 ## Project Structure
 
